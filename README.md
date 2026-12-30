@@ -38,15 +38,15 @@ Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 
 
 软件本身不带模型。在软件的“模型管理 → 在线下载模型”里点一下就能装，也可以在这里下载 zip，拖进软件窗口。
 
-- [凑企鹅](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/couqie-61fd140f.zip)，2.2 MB
-- [大肥鱼](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/dafeiyu-1bfad798.zip)，3.7 MB
-- [奶蛙](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/naiwa-5674c0b2.zip)，1.9 MB
-- [弗洛洛](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phrolova-5b1143ae.zip)，3.0 MB
-- [肥糯糯](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/nuonuo-b2ac1698.zip)，3.1 MB
-- [菲比](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-878a3fc2.zip)，2.8 MB
+- [凑企鹅](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/couqie-463db537.zip)，2.2 MB
+- [大肥鱼](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/dafeiyu-4fab5236.zip)，3.8 MB
+- [奶蛙](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/naiwa-1e5a7a90.zip)，1.9 MB
+- [弗洛洛](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phrolova-3441cb7c.zip)，3.4 MB
+- [肥糯糯](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/nuonuo-8de1c3e7.zip)，3.1 MB
+- [菲比](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-17db4f3e.zip)，2.8 MB
 
 ## 模型使用声明
 
-非公开的个人用途可以随意使用，不用告诉我。公开使用（发视频、发图、直播、放进作品或软件、转发给别人等）需要署名：模型作者 Flowershangfromthebranches（ https://github.com/Flowershangfromthebranches/cute-cursor ）。声明只针对模型的制作部分，角色形象和配音的权利归各自的权利人。
+非公开的个人用途可以随意使用，不用告诉我。公开使用（发视频、发图、直播、放进作品或软件、转发给别人等）需要署名：模型作者 Flowershangfromthebranches（https://github.com/Flowershangfromthebranches/cute-cursor）。声明只针对模型的制作部分，角色形象和配音的权利归各自的权利人。
 
 Free for private, personal use. Any public use (videos, pictures, streams, other works or software, sharing with others) must credit: Model by Flowershangfromthebranches (https://github.com/Flowershangfromthebranches/cute-cursor). This covers the making of the models only. Rights to the characters and voices stay with their owners.
