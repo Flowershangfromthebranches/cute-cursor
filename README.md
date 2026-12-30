@@ -47,6 +47,6 @@ Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 
 
 ## 模型使用声明
 
-非公开的个人用途可以随意使用，不用告诉我。公开使用（发视频、发图、直播、放进作品或软件、转发给别人等）需要署名：模型作者 Flowershangfromthebranches（https://github.com/Flowershangfromthebranches/cute-cursor）。声明只针对模型的制作部分，角色形象和配音的权利归各自的权利人。
+非公开的个人用途可以随意使用，不用告诉我。公开使用（发视频、发图、直播、放进作品或软件、转发给别人等）需要署名：模型作者 Flowershangfromthebranches（ https://github.com/Flowershangfromthebranches/cute-cursor ）。声明只针对模型的制作部分，角色形象和配音的权利归各自的权利人。
 
 Free for private, personal use. Any public use (videos, pictures, streams, other works or software, sharing with others) must credit: Model by Flowershangfromthebranches (https://github.com/Flowershangfromthebranches/cute-cursor). This covers the making of the models only. Rights to the characters and voices stay with their owners.
