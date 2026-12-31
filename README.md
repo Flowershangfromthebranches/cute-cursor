@@ -44,6 +44,7 @@ Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 
 - [弗洛洛](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phrolova-3441cb7c.zip)，3.4 MB
 - [肥糯糯](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/nuonuo-8de1c3e7.zip)，3.1 MB
 - [菲比](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-17db4f3e.zip)，2.8 MB
+- [菲比 2D](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-2d-c882a123.zip)，1.9 MB
 
 ## 模型使用声明
 
