@@ -18,21 +18,21 @@
 
 **Credit to the original.** Cute Cursor is a recreation of [Cat Cursor](https://www.catcursor.space/) by [bitan paul (@bitan_builds)](https://x.com/bitan_builds). The idea of a little character that replaces your pointer, makes a sound when you change the volume and reacts to what you do is theirs, not mine, and this app would not exist without their work. Cat Cursor is a paid app: if you like this kind of cursor, please [try the original](https://play.catcursor.space/) and buy it to support its creator. This project is not affiliated with, authorized or endorsed by them. If you share it, please credit the original too.
 
-## 下载 2.17.0
+## 下载 2.19.0
 
 | 电脑 | 下载 |
 |---|---|
-| Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.17.0/Cute-Cursor-Mac-Apple.zip)，2.2 MB |
-| Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.17.0/Cute-Cursor-Mac-Intel.zip)，2.2 MB |
-| Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.17.0/Cute-Cursor-Windows.exe)，5.6 MB |
+| Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Mac-Apple.zip)，3.0 MB |
+| Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Mac-Intel.zip)，3.0 MB |
+| Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Windows.exe)，10.1 MB |
 
 Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 → 隐私与安全性”最下面点“仍要打开”。
 
 ### 这一版改了什么
 
-- 可以检查更新了：有新版本会提醒，点一下就换上，模型和设置都留着
-- 可以在线下载模型：在“模型管理”里点一下就能装上
-- 拖动选择文字时，角色会站到字的上面或下面，不再挡住左右的字
+- 新增“光标和角色距离”：在设置里拖动滑块，调节光标和角色之间隔多远
+- 摇一摇新增“旋转随力度”开关：打开后甩得越用力，眩晕时转得越快
+- 新增 Linux 版（主要面向统信 UOS），提供 .deb 安装包和免安装压缩包
 
 ## 模型
 
