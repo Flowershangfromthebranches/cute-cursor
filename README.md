@@ -1,6 +1,6 @@
 # Cute Cursor
 
-跟着鼠标走的桌面角色光标，支持 Mac 和 Windows。这个仓库只放打包好的软件和模型，软件里的“检查更新”和“在线下载模型”也从这里下载。
+跟着鼠标走的桌面角色光标，支持 Mac、Windows 和 Linux（统信 UOS）。这个仓库只放打包好的软件和模型，软件里的“检查更新”和“在线下载模型”也从这里下载。
 
 ## 致敬原作：Cat Cursor
 
@@ -25,8 +25,11 @@
 | Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Mac-Apple.zip)，3.0 MB |
 | Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Mac-Intel.zip)，3.0 MB |
 | Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Windows.exe)，10.1 MB |
+| Linux（统信 UOS 等，x64） | [Cute-Cursor-Linux-amd64.deb](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Linux-amd64.deb)，69.5 MB（安装包）；[Cute-Cursor-Linux-amd64.tar.gz](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Linux-amd64.tar.gz)，94.5 MB（免安装） |
 
 Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 → 隐私与安全性”最下面点“仍要打开”。
+
+Linux 版主要面向统信 UOS：`.deb` 双击安装，或在终端运行 `sudo dpkg -i Cute-Cursor-Linux-amd64.deb`；免安装包解压后运行 `./cute-cursor/run.sh`（需要 X11 桌面，统信 UOS 默认即是）。
 
 ### 这一版改了什么
 
