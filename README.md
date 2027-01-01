@@ -1,6 +1,6 @@
 # Cute Cursor
 
-跟着鼠标走的桌面角色光标，支持 Mac、Windows 和 Linux（统信 UOS）。这个仓库只放打包好的软件和模型，软件里的“检查更新”和“在线下载模型”也从这里下载。
+跟着鼠标走的桌面角色光标，支持 Mac 和 Windows。这个仓库只放打包好的软件和模型，软件里的“检查更新”和“在线下载模型”也从这里下载。
 
 ## 致敬原作：Cat Cursor
 
@@ -18,39 +18,39 @@
 
 **Credit to the original.** Cute Cursor is a recreation of [Cat Cursor](https://www.catcursor.space/) by [bitan paul (@bitan_builds)](https://x.com/bitan_builds). The idea of a little character that replaces your pointer, makes a sound when you change the volume and reacts to what you do is theirs, not mine, and this app would not exist without their work. Cat Cursor is a paid app: if you like this kind of cursor, please [try the original](https://play.catcursor.space/) and buy it to support its creator. This project is not affiliated with, authorized or endorsed by them. If you share it, please credit the original too.
 
-## 下载 2.19.0
+## 下载 2.20.0
 
 | 电脑 | 下载 |
 |---|---|
-| Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Mac-Apple.zip)，3.0 MB |
-| Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Mac-Intel.zip)，3.0 MB |
-| Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Windows.exe)，10.1 MB |
-| Linux（统信 UOS 等，x64） | [Cute-Cursor-Linux-amd64.deb](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Linux-amd64.deb)，69.5 MB（安装包）；[Cute-Cursor-Linux-amd64.tar.gz](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.19.0/Cute-Cursor-Linux-amd64.tar.gz)，94.5 MB（免安装） |
+| Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.20.0/Cute-Cursor-Mac-Apple.zip)，3.1 MB |
+| Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.20.0/Cute-Cursor-Mac-Intel.zip)，3.2 MB |
+| Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.20.0/Cute-Cursor-Windows.exe)，10.3 MB |
 
 Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 → 隐私与安全性”最下面点“仍要打开”。
 
-Linux 版主要面向统信 UOS：`.deb` 双击安装，或在终端运行 `sudo dpkg -i Cute-Cursor-Linux-amd64.deb`；免安装包解压后运行 `./cute-cursor/run.sh`（需要 X11 桌面，统信 UOS 默认即是）。
-
 ### 这一版改了什么
 
-- 新增“光标和角色距离”：在设置里拖动滑块，调节光标和角色之间隔多远
-- 摇一摇新增“旋转随力度”开关：打开后甩得越用力，眩晕时转得越快
-- 新增 Linux 版（主要面向统信 UOS），提供 .deb 安装包和免安装压缩包
+- 官方角色模型升级为加密签名包（.ccpack），导入与运行时按需内存解密，兼顾资产保护与低占用
+- 模型和插件可以更改存储位置：选择新的文件夹，现有内容会复制过去，原文件保留，同名文件不覆盖
+- 修复全屏玩游戏、看视频时角色不能走路和奔跑的问题
+- 修复调音量、录屏时角色偶尔不出声，以及说话气泡偶尔消失的问题
+- 关于页新增版权声明与 QQ 交流群二维码，调整顶部标签顺序
 
 ## 模型
 
-软件本身不带模型。在软件的“模型管理 → 在线下载模型”里点一下就能装，也可以在这里下载 zip，拖进软件窗口。
+软件本身不带模型。在软件的“模型管理 → 在线下载模型”里点一下就能装，也可以在这里下载 .ccpack 加密角色包，拖进软件窗口。
 
-- [凑企鹅](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/couqie-463db537.zip)，2.2 MB
-- [大肥鱼](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/dafeiyu-4fab5236.zip)，3.8 MB
-- [奶蛙](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/naiwa-1e5a7a90.zip)，1.9 MB
-- [弗洛洛](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phrolova-3441cb7c.zip)，3.4 MB
-- [肥糯糯](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/nuonuo-8de1c3e7.zip)，3.1 MB
-- [菲比](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-17db4f3e.zip)，2.8 MB
-- [菲比 2D](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-2d-c882a123.zip)，1.9 MB
+- [凑企鹅](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/couqie-73453691.ccpack)，2.3 MB
+- [大肥鱼](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/dafeiyu-cc456479.ccpack)，3.8 MB
+- [奶蛙](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/naiwa-193ce32f.ccpack)，2.0 MB
+- [弗洛洛](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phrolova-a10a9c27.ccpack)，3.4 MB
+- [肥糯糯](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/nuonuo-a9a0934a.ccpack)，3.1 MB
+- [菲比](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-f8830710.ccpack)，2.9 MB
+- [菲比 2D](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-2d-e7a83d18.ccpack)，2.0 MB
+- [钟离](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/zhongli-2632670b.ccpack)，2.3 MB
 
 ## 模型使用声明
 
-非公开的个人用途可以随意使用，不用告诉我。公开使用（发视频、发图、直播、放进作品或软件、转发给别人等）需要署名：模型作者 Flowershangfromthebranches（ https://github.com/Flowershangfromthebranches/cute-cursor ）。声明只针对模型的制作部分，角色形象和配音的权利归各自的权利人。
+非公开的个人用途可以随意免费使用。公开使用（发视频、发图、直播、转发等）请署名：模型作者 Flowershangfromthebranches（ https://github.com/Flowershangfromthebranches/cute-cursor ）。禁止收费倒卖、去除署名重新打包或拆解提取模型制作素材二次分发。本声明仅针对模型的二创制作部分（建模、贴图、动作等），角色形象、设定和配音的权利归各自的原版权方所有。
 
-Free for private, personal use. Any public use (videos, pictures, streams, other works or software, sharing with others) must credit: Model by Flowershangfromthebranches (https://github.com/Flowershangfromthebranches/cute-cursor). This covers the making of the models only. Rights to the characters and voices stay with their owners.
+Free for private, personal use. Public use (videos, images, streams, sharing) must credit: Model by Flowershangfromthebranches (https://github.com/Flowershangfromthebranches/cute-cursor). Paid reselling, removing attribution, or extracting model assets for redistribution is prohibited. This covers the derivative model-making work only (modeling, textures, motions). Rights to the characters and voices stay with their original owners.

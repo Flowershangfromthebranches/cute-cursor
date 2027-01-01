@@ -1,3 +1,3 @@
-非公开的个人用途可以随意使用，不用告诉我。公开使用（发视频、发图、直播、放进作品或软件、转发给别人等）需要署名：模型作者 Flowershangfromthebranches（https://github.com/Flowershangfromthebranches/cute-cursor）。声明只针对模型的制作部分，角色形象和配音的权利归各自的权利人。
+非公开的个人用途可以随意免费使用。公开使用（发视频、发图、直播、转发等）请署名：模型作者 Flowershangfromthebranches（https://github.com/Flowershangfromthebranches/cute-cursor）。禁止收费倒卖、去除署名重新打包或拆解提取模型制作素材二次分发。本声明仅针对模型的二创制作部分（建模、贴图、动作等），角色形象、设定和配音的权利归各自的原版权方所有。
 
-Free for private, personal use. Any public use (videos, pictures, streams, other works or software, sharing with others) must credit: Model by Flowershangfromthebranches (https://github.com/Flowershangfromthebranches/cute-cursor). This covers the making of the models only. Rights to the characters and voices stay with their owners.
+Free for private, personal use. Public use (videos, images, streams, sharing) must credit: Model by Flowershangfromthebranches (https://github.com/Flowershangfromthebranches/cute-cursor). Paid reselling, removing attribution, or extracting model assets for redistribution is prohibited. This covers the derivative model-making work only (modeling, textures, motions). Rights to the characters and voices stay with their original owners.
