@@ -1,6 +1,6 @@
 # Cute Cursor
 
-跟着鼠标走的桌面角色光标，支持 Mac 和 Windows。这个仓库只放打包好的软件和模型，软件里的“检查更新”和“在线下载模型”也从这里下载。
+跟着鼠标走的桌面角色光标，支持 Mac、Windows 和 Linux。这个仓库只放打包好的软件、插件和模型，软件里的“检查更新”和“在线下载模型”也从这里下载。
 
 ## 致敬原作：Cat Cursor
 
@@ -25,8 +25,11 @@
 | Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Mac-Apple.zip)，3.2 MB |
 | Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Mac-Intel.zip)，3.3 MB |
 | Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Windows.exe)，10.5 MB |
+| Linux（统信 UOS / Deepin / Debian，amd64） | [Cute-Cursor-Linux-amd64.deb](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Linux-amd64.deb)，70.6 MB；[Cute-Cursor-Linux-amd64.tar.gz](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Linux-amd64.tar.gz)，95.5 MB（免安装） |
 
 Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 → 隐私与安全性”最下面点“仍要打开”。
+
+Linux 安装包：`sudo dpkg -i Cute-Cursor-Linux-amd64.deb`（缺依赖再执行 `sudo apt-get -f install`）；免安装包解压后运行 `./cute-cursor/run.sh`。需要 X11 会话和窗口合成器；Linux 版暂不支持插件，也不支持软件内自动更新。
 
 ### 这一版改了什么
 
@@ -43,6 +46,13 @@ Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 
 - 修复用完键盘以后，角色有时一直很小的问题
 - 创意工坊的标题和 Mac 窗口左上角的按钮对齐
 - 官方插件和模型一样加密、签名：改过的装不上，别的插件也读不到它的代码
+
+## 插件
+
+需要软件 2.22.0 及以上。在软件的“插件”页导入 `.ccplugin` 文件（支持 Mac 和 Windows，Linux 版暂不支持）。
+
+- [一起打字 1.3.0](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Plugin-Typing-Buddy.ccplugin)：在输入框里打字时，角色会跑到文字旁边，用自己的方式召唤键盘，跟着文字一边走一边敲；只看按键和文字光标位置，不读取、不保存你写的内容，密码框里不出现
+- [创意工坊 2.1.0](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Plugin-Workshop.ccplugin)：给任何角色改动作、做新动作，给每个动作配声音、台词和特效，自己定什么时候演；给没有骨骼的 3D 模型绑骨骼；给新角色搭专属的打字键盘；还能让 AI 来帮你做
 
 ## 模型
 
