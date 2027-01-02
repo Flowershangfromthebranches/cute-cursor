@@ -25,11 +25,14 @@
 | Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Mac-Apple.zip)，3.2 MB |
 | Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Mac-Intel.zip)，3.3 MB |
 | Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Windows.exe)，10.5 MB |
+| Windows 7 | [Cute-Cursor-Windows7.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Windows7.exe)，9.0 MB |
 | Linux（统信 UOS / Deepin / Debian，amd64） | [Cute-Cursor-Linux-amd64.deb](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Linux-amd64.deb)，70.6 MB；[Cute-Cursor-Linux-amd64.tar.gz](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Linux-amd64.tar.gz)，95.5 MB（免安装） |
 
 Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 → 隐私与安全性”最下面点“仍要打开”。
 
 Linux 安装包：`sudo dpkg -i Cute-Cursor-Linux-amd64.deb`（缺依赖再执行 `sudo apt-get -f install`）；免安装包解压后运行 `./cute-cursor/run.sh`。需要 X11 会话和窗口合成器；Linux 版暂不支持插件，也不支持软件内自动更新。
+
+Windows 7 版需要先安装微软的 WebView2 运行库 109 版（最后一个支持 Windows 7 的版本；没装时软件会弹框提示并打开下载页）。Win7 上没有 DirectComposition，角色和插件悬浮窗的透明是用色键模拟的，边缘会有一点紫边、半透明阴影偏紫，打字时角色不变淡；这个版本不支持软件内自动更新。
 
 ### 这一版改了什么
 
