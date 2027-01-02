@@ -18,32 +18,42 @@
 
 **Credit to the original.** Cute Cursor is a recreation of [Cat Cursor](https://www.catcursor.space/) by [bitan paul (@bitan_builds)](https://x.com/bitan_builds). The idea of a little character that replaces your pointer, makes a sound when you change the volume and reacts to what you do is theirs, not mine, and this app would not exist without their work. Cat Cursor is a paid app: if you like this kind of cursor, please [try the original](https://play.catcursor.space/) and buy it to support its creator. This project is not affiliated with, authorized or endorsed by them. If you share it, please credit the original too.
 
-## 下载 2.20.0
+## 下载 2.22.0
 
 | 电脑 | 下载 |
 |---|---|
-| Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.20.0/Cute-Cursor-Mac-Apple.zip)，3.1 MB |
-| Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.20.0/Cute-Cursor-Mac-Intel.zip)，3.2 MB |
-| Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.20.0/Cute-Cursor-Windows.exe)，10.3 MB |
+| Mac，苹果芯片（M1 以后） | [Cute-Cursor-Mac-Apple.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Mac-Apple.zip)，3.2 MB |
+| Mac，Intel 芯片 | [Cute-Cursor-Mac-Intel.zip](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Mac-Intel.zip)，3.3 MB |
+| Windows 10、11 | [Cute-Cursor-Windows.exe](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/v2.22.0/Cute-Cursor-Windows.exe)，10.5 MB |
 
 Mac 第一次打开时，系统会说无法验证开发者：到“系统设置 → 隐私与安全性”最下面点“仍要打开”。
 
 ### 这一版改了什么
 
-- 官方角色模型升级为加密签名包（.ccpack），导入与运行时按需内存解密，兼顾资产保护与低占用
-- 模型和插件可以更改存储位置：选择新的文件夹，现有内容会复制过去，原文件保留，同名文件不覆盖
-- 修复全屏玩游戏、看视频时角色不能走路和奔跑的问题
-- 修复调音量、录屏时角色偶尔不出声，以及说话气泡偶尔消失的问题
-- 关于页新增版权声明与 QQ 交流群二维码，调整顶部标签顺序
+- 新插件“创意工坊”：给任何角色改动作、做新动作，给每个动作配声音、台词和特效，自己定什么时候演
+- 工坊可以给没有骨骼的 3D 模型绑骨骼：以前只会滑行的角色，绑好以后会迈步、摆手、转身
+- 工坊可以给新角色搭专属的打字键盘：配色、怎么召唤出来、用哪个动作，配合“一起打字”1.2.0 使用
+- 工坊可以让 AI 来操作：打开开关，把一行命令填进支持 MCP 的 AI 软件就行
+- 加密的模型更安全：插件只能换动作，读不到模型文件，也改不了头发、身材这些样子
+- 修复 Windows 上一部分自己导入的模型走路时出错、只会滑行的问题
+- “一起打字”召唤键盘时，特效边缘柔和淡出，不再被切出一个方框
+- “一起打字”1.3.0：输入框上面放不下时，角色站到文字右边跟着走，不再挡住候选框和网址预测
+- 修复在 Chrome、Edge 地址栏里打中文，字多了会追上角色、被盖住的问题（Mac）
+- 修复插件换成新版以后还在跑旧版、要重开软件才生效的问题
+- 修复用完键盘以后，角色有时一直很小的问题
+- 创意工坊的标题和 Mac 窗口左上角的按钮对齐
+- 官方插件和模型一样加密、签名：改过的装不上，别的插件也读不到它的代码
 
 ## 模型
 
 软件本身不带模型。在软件的“模型管理 → 在线下载模型”里点一下就能装，也可以在这里下载 .ccpack 加密角色包，拖进软件窗口。
 
 - [凑企鹅](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/couqie-73453691.ccpack)，2.3 MB
+- [卡提希娅](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/cartethyia-e90bf883.ccpack)，2.8 MB
 - [大肥鱼](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/dafeiyu-cc456479.ccpack)，3.8 MB
 - [奶蛙](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/naiwa-193ce32f.ccpack)，2.0 MB
 - [弗洛洛](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phrolova-a10a9c27.ccpack)，3.4 MB
+- [猪猪](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/zhuzhu-dd1200b9.ccpack)，0.4 MB
 - [肥糯糯](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/nuonuo-a9a0934a.ccpack)，3.1 MB
 - [菲比](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-f8830710.ccpack)，2.9 MB
 - [菲比 2D](https://github.com/Flowershangfromthebranches/cute-cursor/releases/download/models/phoebe-2d-e7a83d18.ccpack)，2.0 MB
